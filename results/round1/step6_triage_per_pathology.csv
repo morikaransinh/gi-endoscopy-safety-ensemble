@@ -1,0 +1,9 @@
+class,test_images,flag_rate_default,flag_rate_highsens
+Barretts esophagus,19,0.6316,0.8421
+Blood in lumen,34,0.9706,1.0
+Colon diverticula,6,0.6667,1.0
+Colon polyps,163,0.9325,0.9816
+Colorectal cancer,28,0.9286,0.9643
+Esophagitis,22,0.4545,0.7273
+Gastric polyps,13,0.7692,0.9231
+Mucosal inflammation large bowel,6,0.5,1.0

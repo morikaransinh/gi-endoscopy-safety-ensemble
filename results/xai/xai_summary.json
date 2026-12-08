@@ -1,0 +1,28 @@
+{
+  "n_test": 1586,
+  "macro_f1_check": 0.7379157570553452,
+  "a_deletion": {
+    "mean_auc_cam": 0.24027377121211563,
+    "mean_auc_random": 0.3585164452154861,
+    "share_cam_better": 0.6651954602774275,
+    "wilcoxon_p": 4.351714024025174e-69,
+    "success_criterion_75pct": false,
+    "share_cam_better_correct": 0.6718061674008811,
+    "share_cam_better_wrong": 0.625
+  },
+  "b_shortcut": {
+    "mean_dark_energy_share": 0.10858273368403973,
+    "mean_dark_area_share": 0.20406365605050047,
+    "energy_to_area_ratio": 0.5321022654674398,
+    "share_peak_in_dark": 0.033417402269861285,
+    "share_images_ratio_above_1": 0.0510718789407314
+  },
+  "c_agreement": {
+    "mean": 0.30684088820559147,
+    "mean_correct": 0.30347220761393295,
+    "mean_wrong": 0.32732366930308643,
+    "auroc_low_agreement_detects_error": 0.46493798510593665
+  },
+  "d_gallery_images": 23,
+  "minutes": 25.9
+}

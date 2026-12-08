@@ -1,0 +1,52 @@
+{
+  "pick": "convnext_t384 + convnextv2_t384 + effnetv2s384 + eva02_s336",
+  "setting": "average of per-model choices",
+  "val_macro_f1": 0.7395270039336114,
+  "test": {
+    "macro_f1": 0.7383392131004881,
+    "macro_precision": 0.7771745325090472,
+    "macro_recall": 0.7272546916586303,
+    "accuracy": 0.8593947036569988,
+    "mcc": 0.842849665808812
+  },
+  "test_macro_f1_ci": [
+    0.6883,
+    0.7708
+  ],
+  "test_macro_f1_leakfree": 0.7383025623129111,
+  "n_leak_test_images": 9,
+  "beats_paper_macro_f1": true,
+  "repro": {
+    "macro_f1": 0.7379845626540175,
+    "macro_precision": 0.729663335246387,
+    "macro_recall": 0.7686072037549891,
+    "accuracy": 0.8436317780580076,
+    "mcc": 0.8268358403551646,
+    "macro_f1_ci": [
+      0.6989,
+      0.7672
+    ]
+  },
+  "per_model_choice": {
+    "convnext_t384": {
+      "weights": "swa",
+      "head": "end_to_end",
+      "val_macro_f1": 0.7093112029685251
+    },
+    "convnextv2_t384": {
+      "weights": "best",
+      "head": "end_to_end",
+      "val_macro_f1": 0.7021517094954159
+    },
+    "effnetv2s384": {
+      "weights": "swa",
+      "head": "head_rus",
+      "val_macro_f1": 0.6841051699599686
+    },
+    "eva02_s336": {
+      "weights": "best",
+      "head": "head_rus",
+      "val_macro_f1": 0.7072239419074807
+    }
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "seed_stability": [
+    {
+      "model": "convnext_t384",
+      "test_macro_f1_mean": 0.6795085193980169,
+      "test_macro_f1_sd": 0.030763967021758765,
+      "test_macro_f1_per_seed": [
+        0.715,
+        0.6627,
+        0.6608
+      ],
+      "test_accuracy_mean": 0.8398486759142495,
+      "test_accuracy_sd": 0.005778783978506728,
+      "test_accuracy_per_seed": [
+        0.8411,
+        0.8449,
+        0.8335
+      ],
+      "test_mcc_mean": 0.820781836124457,
+      "test_mcc_sd": 0.006555115327962618,
+      "test_mcc_per_seed": [
+        0.8228,
+        0.8261,
+        0.8135
+      ],
+      "val_macro_f1_mean": 0.705355463122355,
+      "val_macro_f1_sd": 0.006091300112105232,
+      "val_macro_f1_per_seed": [
+        0.7093,
+        0.6983,
+        0.7084
+      ]
+    },
+    {
+      "model": "convnextv2_t384",
+      "test_macro_f1_mean": 0.7097818753881434,
+      "test_macro_f1_sd": 0.011245845563446601,
+      "test_macro_f1_per_seed": [
+        0.6972,
+        0.7134,
+        0.7188
+      ],
+      "test_accuracy_mean": 0.8385876418663304,
+      "test_accuracy_sd": 0.009520598279029938,
+      "test_accuracy_per_seed": [
+        0.8285,
+        0.8474,
+        0.8398
+      ],
+      "test_mcc_mean": 0.8200796605283078,
+      "test_mcc_sd": 0.00997054168998908,
+      "test_mcc_per_seed": [
+        0.8095,
+        0.8293,
+        0.8214
+      ],
+      "val_macro_f1_mean": 0.707478529971759,
+      "val_macro_f1_sd": 0.004655497856554477,
+      "val_macro_f1_per_seed": [
+        0.7022,
+        0.7108,
+        0.7095
+      ]
+    },
+    {
+      "model": "effnetv2s384",
+      "test_macro_f1_mean": 0.6997519776194903,
+      "test_macro_f1_sd": 0.009174312180629087,
+      "test_macro_f1_per_seed": [
+        0.7103,
+        0.6941,
+        0.6948
+      ],
+      "test_accuracy_mean": 0.8329129886506936,
+      "test_accuracy_sd": 0.005604157892380563,
+      "test_accuracy_per_seed": [
+        0.8392,
+        0.8285,
+        0.831
+      ],
+      "test_mcc_mean": 0.8133533228538657,
+      "test_mcc_sd": 0.006197791506025123,
+      "test_mcc_per_seed": [
+        0.8203,
+        0.8085,
+        0.8112
+      ],
+      "val_macro_f1_mean": 0.6867042817039618,
+      "val_macro_f1_sd": 0.007920008156693371,
+      "val_macro_f1_per_seed": [
+        0.6841,
+        0.6956,
+        0.6804
+      ]
+    },
+    {
+      "model": "eva02_s336",
+      "test_macro_f1_mean": 0.6970969580913945,
+      "test_macro_f1_sd": 0.025309241782418328,
+      "test_macro_f1_per_seed": [
+        0.6689,
+        0.7177,
+        0.7047
+      ],
+      "test_accuracy_mean": 0.8278688524590164,
+      "test_accuracy_sd": 0.0027483599896220645,
+      "test_accuracy_per_seed": [
+        0.8291,
+        0.8298,
+        0.8247
+      ],
+      "test_mcc_mean": 0.8079816573207809,
+      "test_mcc_sd": 0.0029372658275472903,
+      "test_mcc_per_seed": [
+        0.8087,
+        0.8105,
+        0.8047
+      ],
+      "val_macro_f1_mean": 0.7018251559487981,
+      "val_macro_f1_sd": 0.010928093610096506,
+      "val_macro_f1_per_seed": [
+        0.7072,
+        0.6892,
+        0.709
+      ]
+    },
+    {
+      "model": "ENSEMBLE",
+      "test_macro_f1_mean": 0.7289353267374317,
+      "test_macro_f1_sd": 0.017145066547460147,
+      "test_macro_f1_per_seed": [
+        0.7383,
+        0.7393,
+        0.7091
+      ],
+      "test_accuracy_mean": 0.8585540142917192,
+      "test_accuracy_sd": 0.0057211675446895,
+      "test_accuracy_per_seed": [
+        0.8594,
+        0.8638,
+        0.8525
+      ],
+      "test_mcc_mean": 0.8417970540172292,
+      "test_mcc_sd": 0.006405296976821113,
+      "test_mcc_per_seed": [
+        0.8428,
+        0.8476,
+        0.8349
+      ],
+      "val_macro_f1_mean": 0.7349810112869163,
+      "val_macro_f1_sd": 0.011702882076629489,
+      "val_macro_f1_per_seed": [
+        0.7395,
+        0.7217,
+        0.7437
+      ]
+    }
+  ],
+  "seed_ensemble_12": {
+    "val": {
+      "macro_f1": 0.7389677700253595,
+      "accuracy": 0.8468809073724007,
+      "mcc": 0.8290489171625418
+    },
+    "test": {
+      "macro_f1": 0.7316996476474243,
+      "accuracy": 0.860655737704918,
+      "mcc": 0.8441854411345778
+    },
+    "val_s42": 0.7395270039336114,
+    "claimed": false
+  },
+  "hk": {
+    "val_macro_f1": 0.7448008287794328,
+    "threshold_mean_plus_2sd": 0.7583867754401753,
+    "noHK_val_mean": 0.7349810112869163,
+    "noHK_val_sd": 0.011702882076629489,
+    "helpful": false,
+    "test_macro_f1": 0.7532483724610245,
+    "per_class_test_f1": [
+      {
+        "class": "Barretts esophagus",
+        "noHK_mean": 0.5373207885304659,
+        "noHK_sd": 0.023441235281929162,
+        "HK": 0.6842105263157895
+      },
+      {
+        "class": "Cecum",
+        "noHK_mean": 0.4968635112707716,
+        "noHK_sd": 0.03639579018280905,
+        "HK": 0.49122807017543857
+      },
+      {
+        "class": "Esophagitis",
+        "noHK_mean": 0.4024818142918271,
+        "noHK_sd": 0.03536703793271741,
+        "HK": 0.5185185185185185
+      },
+      {
+        "class": "Dyed-lifted-polyps",
+        "noHK_mean": 0.8640085061137692,
+        "noHK_sd": 0.019099729836667228,
+        "HK": 0.875
+      },
+      {
+        "class": "Dyed-resection-margins",
+        "noHK_mean": 0.9263157894736841,
+        "noHK_sd": 1.3597399555105182e-16,
+        "HK": 0.9347826086956522
+      },
+      {
+        "class": "Retroflex rectum",
+        "noHK_mean": 0.7325396825396826,
+        "noHK_sd": 0.017870365474916976,
+        "HK": 0.7878787878787878
+      }
+    ]
+  },
+  "baseline": {
+    "repro": 0.738,
+    "printed": 0.7211
+  },
+  "choices": {
+    "s42/convnext_t384": "swa|end_to_end",
+    "s42/convnextv2_t384": "best|end_to_end",
+    "s42/effnetv2s384": "swa|head_rus",
+    "s42/eva02_s336": "best|head_rus",
+    "s7/convnext_t384": "best|head_hybrid",
+    "s7/convnextv2_t384": "best|head_rus",
+    "s7/effnetv2s384": "swa|head_rus",
+    "s7/eva02_s336": "swa|end_to_end",
+    "s2024/convnext_t384": "swa|head_hybrid",
+    "s2024/convnextv2_t384": "swa|end_to_end",
+    "s2024/effnetv2s384": "swa|head_hybrid",
+    "s2024/eva02_s336": "best|end_to_end",
+    "hk/convnext_t384": "swa|end_to_end",
+    "hk/convnextv2_t384": "best|end_to_end",
+    "hk/effnetv2s384": "best|end_to_end",
+    "hk/eva02_s336": "swa|head_class_weight"
+  }
+}

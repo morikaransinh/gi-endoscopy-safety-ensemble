@@ -1,0 +1,10 @@
+torch>=2.0
+torchvision>=0.15
+timm>=1.0
+numpy
+pillow
+pandas
+scikit-learn
+imbalanced-learn
+scipy
+streamlit>=1.30

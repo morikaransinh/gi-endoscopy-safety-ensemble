@@ -1,0 +1,23 @@
+class,test_images,f1
+Accessory tools,253,0.953
+Barretts esophagus,19,0.516
+Blood in lumen,34,0.904
+Cecum,23,0.489
+Colon diverticula,6,0.8
+Colon polyps,163,0.877
+Colorectal cancer,28,0.542
+Duodenal bulb,41,0.786
+Dyed-lifted-polyps,28,0.842
+Dyed-resection-margins,49,0.926
+Esophagitis,22,0.368
+Gastric polyps,13,0.64
+Gastroesophageal_junction_normal z-line,66,0.828
+Ileocecal valve,40,0.795
+Mucosal inflammation large bowel,6,0.5
+Normal esophagus,28,0.82
+Normal mucosa and vascular pattern in the large bowel,293,0.874
+Normal stomach,194,0.911
+Pylorus,78,0.906
+Resected polyps,19,0.323
+Retroflex rectum,14,0.75
+Small bowel_terminal ileum,169,0.896

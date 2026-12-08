@@ -1,0 +1,45 @@
+alpha,class,test_images,coverage
+0.05,Accessory tools,253,0.9802
+0.05,Barretts esophagus,19,0.8947
+0.05,Blood in lumen,34,1.0
+0.05,Cecum,23,0.8261
+0.05,Colon diverticula,6,1.0
+0.05,Colon polyps,163,0.9693
+0.05,Colorectal cancer,28,0.8571
+0.05,Duodenal bulb,41,0.9024
+0.05,Dyed-lifted-polyps,28,0.9643
+0.05,Dyed-resection-margins,49,0.9796
+0.05,Esophagitis,22,0.6818
+0.05,Gastric polyps,13,1.0
+0.05,Gastroesophageal_junction_normal z-line,66,1.0
+0.05,Ileocecal valve,40,0.95
+0.05,Mucosal inflammation large bowel,6,0.8333
+0.05,Normal esophagus,28,0.9643
+0.05,Normal mucosa and vascular pattern in the large bowel,293,0.9659
+0.05,Normal stomach,194,0.9536
+0.05,Pylorus,78,0.9744
+0.05,Resected polyps,19,0.7368
+0.05,Retroflex rectum,14,1.0
+0.05,Small bowel_terminal ileum,169,0.9467
+0.1,Accessory tools,253,0.9723
+0.1,Barretts esophagus,19,0.7895
+0.1,Blood in lumen,34,1.0
+0.1,Cecum,23,0.6957
+0.1,Colon diverticula,6,0.8333
+0.1,Colon polyps,163,0.9632
+0.1,Colorectal cancer,28,0.75
+0.1,Duodenal bulb,41,0.878
+0.1,Dyed-lifted-polyps,28,0.9286
+0.1,Dyed-resection-margins,49,0.9796
+0.1,Esophagitis,22,0.5
+0.1,Gastric polyps,13,0.6923
+0.1,Gastroesophageal_junction_normal z-line,66,0.9545
+0.1,Ileocecal valve,40,0.875
+0.1,Mucosal inflammation large bowel,6,0.6667
+0.1,Normal esophagus,28,0.9643
+0.1,Normal mucosa and vascular pattern in the large bowel,293,0.9556
+0.1,Normal stomach,194,0.933
+0.1,Pylorus,78,0.9487
+0.1,Resected polyps,19,0.3158
+0.1,Retroflex rectum,14,0.8571
+0.1,Small bowel_terminal ileum,169,0.9053

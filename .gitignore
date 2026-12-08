@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+cam_out/
+kaggle/
+data/
+*.log
+.DS_Store
+# never commit credentials
+kaggle.json
+.env

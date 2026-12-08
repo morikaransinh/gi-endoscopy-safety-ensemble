@@ -1,0 +1,81 @@
+{
+  "members": {
+    "convnext_t384": {
+      "max_abs_diff_test": 0.0015350878238677979,
+      "argmax_agree_val": 1.0,
+      "argmax_agree_test": 1.0,
+      "rebuilt_test": {
+        "macro_f1": 0.7150151502324437,
+        "accuracy": 0.8411097099621689,
+        "mcc": 0.8228132529754546
+      },
+      "saved_test": {
+        "macro_f1": 0.7150151502324437,
+        "accuracy": 0.8411097099621689,
+        "mcc": 0.8228132529754546
+      }
+    },
+    "convnextv2_t384": {
+      "max_abs_diff_test": 0.0,
+      "argmax_agree_val": 1.0,
+      "argmax_agree_test": 1.0,
+      "rebuilt_test": {
+        "macro_f1": 0.697165128868326,
+        "accuracy": 0.8284993694829761,
+        "mcc": 0.8095305891641829
+      },
+      "saved_test": {
+        "macro_f1": 0.697165128868326,
+        "accuracy": 0.8284993694829761,
+        "mcc": 0.8095305891641829
+      }
+    },
+    "effnetv2s384": {
+      "max_abs_diff_test": 0.02289789915084839,
+      "argmax_agree_val": 0.9974795211090107,
+      "argmax_agree_test": 0.9987389659520807,
+      "rebuilt_test": {
+        "macro_f1": 0.7102924209356363,
+        "accuracy": 0.8385876418663304,
+        "mcc": 0.8196350416063792
+      },
+      "saved_test": {
+        "macro_f1": 0.7103373704121219,
+        "accuracy": 0.8392181588902901,
+        "mcc": 0.8203370387380347
+      }
+    },
+    "eva02_s336": {
+      "max_abs_diff_test": 6.258487701416016e-07,
+      "argmax_agree_val": 1.0,
+      "argmax_agree_test": 1.0,
+      "rebuilt_test": {
+        "macro_f1": 0.6688607278462909,
+        "accuracy": 0.8291298865069356,
+        "mcc": 0.8087441905088472
+      },
+      "saved_test": {
+        "macro_f1": 0.6688607278462909,
+        "accuracy": 0.8291298865069356,
+        "mcc": 0.8087441905088472
+      }
+    }
+  },
+  "ensemble_test_rebuilt": {
+    "macro_f1": 0.7379157570553452,
+    "accuracy": 0.8587641866330391,
+    "mcc": 0.8421321212437293
+  },
+  "ensemble_test_saved": {
+    "macro_f1": 0.7383392131004881,
+    "accuracy": 0.8593947036569988,
+    "mcc": 0.842849665808812
+  },
+  "ensemble_test_predict_py": {
+    "macro_f1": 0.7379157570553452,
+    "accuracy": 0.8587641866330391,
+    "mcc": 0.8421321212437293
+  },
+  "predict_py_vs_saved_argmax_agree": 0.9993694829760403,
+  "predict_py_vs_saved_max_abs_diff": 0.005759537220001221
+}
